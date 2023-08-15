@@ -1,1 +1,1 @@
-[軒轅劍參Steam工作坊手冊](https://github.com/aabby/SWD3.wiki.git)
+[軒轅劍參Steam工作坊手冊](https://github.com/aabby/SWD3/wiki/軒轅劍參Steam工作坊手冊)
