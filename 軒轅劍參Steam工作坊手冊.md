@@ -9,9 +9,19 @@ Steam版軒轅劍3是基於1999年版的軒轅劍3，大幅改造原始碼為跨
 
 **軒轅劍3工作坊能做到什麼？**
 * 編輯、新增地圖（不完整）
+    遊戲本體有內建地圖編輯功能，可以在SS2DConsole.exe按下編輯來啟動編輯功能，但功能沒有完整寫完。
 * 修改、新增怪物、戰場等
+    解開script_index.ssmod後，可以找到：
+　　　　BattleField.lua                戰鬥配置，可設定背景、音樂、敵人數量與座標
+　　　　BattleFieldBackgroung.lua      戰鬥背景
+　　　　BattleScript.lua               戰鬥流程腳本，所有的戰鬥內事件對話控制
+       GameData_BattleCharData.lua    戰鬥角色數值
 * 修改、新增NPC、劇情等
+    解開script_index.ssmod後，可以找到：
+       GameData_Char.lua              所有NPC的設定
+       Scene.lua                      劇情腳本
 * 修改、新增內部所有的圖形資料
 * 增加音樂音效
 * 修改使用的字體
+　　　　修改Resource\fontType_index.ext可以更換使用的字型，也可以跟字型檔一起上傳至工作坊
 * 因為使用Unicode，可以新增翻譯
