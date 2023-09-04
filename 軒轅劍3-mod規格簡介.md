@@ -8,7 +8,7 @@ mods資料夾建議為mods製作者開發時使用。
 
 * ext
 
-　 ext檔是UTF-8格是的本文檔案，定義了一個mod包含的所有必要訊息，以本文編輯來看：
+　 ext檔是UTF-8格是的本文檔案，定義了一個mod包含的所有必要訊息，這邊以script_index.ext來舉例，用本文編輯來看：
 
 　       * ; mod名稱
 
@@ -42,3 +42,4 @@ mods資料夾建議為mods製作者開發時使用。
 
 　       * MODbundleSave 1
 
+    之後的內容就是定義mod內所有的檔案。
