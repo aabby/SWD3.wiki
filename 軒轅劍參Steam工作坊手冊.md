@@ -34,11 +34,18 @@ Steam版軒轅劍3是基於1999年版的軒轅劍3，大幅改造原始碼為跨
 
 * 修改、新增內部所有的圖形資料
 
+    tsw_index.ssmod內包含了所有的圖形資料，遊戲中使用了兩種圖形副檔名，png與pic，pic是遊戲獨有的圖形格式，可以使用SS2Dtool.exe轉換出來。
+    大部分場合，遊戲中僅使用pic圖形格式，若有修改替換，如戰鬥中的物件，也必須使用相同格式的pic檔。
+
+
 * 增加音樂音效
+
+    music_index.ssmod與snd_index.ssmod內包含了所有的音樂與音效。新增與修改相對單純容易。
 
 * 修改使用的字體
 
-       修改Resource\fontType_index.ext可以更換使用的字型，也可以跟字型檔一起上傳至工作坊
+    修改Resource\fontType_index.ext可以更換使用的字型，也可以跟字型檔一起上傳至工作坊
 
-* 因為使用Unicode，可以新增翻譯
+* 修改本文或翻譯
 
+    script_index.ssmod除了腳本，也包含以txt為副檔名的文字檔，txt必須以UTF-8格式保存。　　　　
